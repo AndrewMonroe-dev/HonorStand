@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'; manifest-src 'self'; worker-src 'self'">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="HonorStand: a money book for a roadside honor stand. Records stay on the phone.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f7f5f0">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b0b0b">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="HonorStand">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="js/main.js"></script>
+<title>HonorStand</title>
+</head>
+<body>
+<div id="practice"></div>
+<main id="view" tabindex="-1">
+  <p class="boot">Opening your records...</p>
+  <noscript><p class="boot">HonorStand needs JavaScript turned on.</p></noscript>
+</main>
+<div id="toasts" class="toasts" aria-live="polite" aria-atomic="true"></div>
+<nav class="tabs" aria-label="Main" hidden>
+  <a href="#/today" data-tab="today">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 10.5 12 4l9 6.5M5.5 9v10h13V9M10 19v-5h4v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span>Today</span>
+  </a>
+  <a href="#/expenses" data-tab="expenses">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3.5h12v17l-2.4-1.6-2.4 1.6-2.4-1.6-2.4 1.6L6 20.5zM9 8h6M9 11.5h6M9 15h3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span>Expenses</span>
+  </a>
+  <a href="#/reports" data-tab="reports">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20h16M7 16.5V11M12 16.5V6M17 16.5v-8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    <span>Reports</span>
+  </a>
+  <a href="#/more" data-tab="more">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.5 7h15M4.5 12h15M4.5 17h15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    <span>More</span>
+  </a>
+</nav>
+</body>
+</html>

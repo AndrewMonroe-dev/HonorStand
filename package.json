@@ -1,0 +1,14 @@
+{
+  "name": "honorstand",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Plans for an unattended roadside stand in Milan, Michigan, plus an offline money tracker that keeps its records on the phone.",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "check": "node tools/build.mjs --check",
+    "test": "node --test \"tests/unit/*.test.mjs\"",
+    "e2e": "node tests/e2e.mjs",
+    "verify": "node tools/build.mjs --check && node --test \"tests/unit/*.test.mjs\" && node tests/e2e.mjs"
+  }
+}

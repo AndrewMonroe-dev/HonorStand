@@ -1,0 +1,12 @@
+# Tools
+node_modules/
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Money records must never reach GitHub. These are the app's default backup and export names.
+honorstand-backup-*.json
+honorstand-*.csv
